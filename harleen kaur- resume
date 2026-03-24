@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harleen Kaur - Resume</title>
+    <style>
+        :root {
+            --primary-text: #2c3e50;
+            --secondary-text: #555;
+            --accent-border: #000;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.5;
+            color: var(--primary-text);
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: #fff;
+            border: 1px solid #eaeaea;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        header {
+            text-align: left;
+            border-bottom: 3px solid var(--accent-border);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        h1 { margin: 0; font-size: 2.2em; letter-spacing: 1px; }
+        .contact-bar {
+            margin-top: 8px;
+            font-size: 0.85em;
+            color: var(--secondary-text);
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .container { display: flex; gap: 40px; }
+        .main-col { flex: 2; }
+        .side-col { flex: 1; border-left: 1px solid #eee; padding-left: 20px; }
+        
+        h2 {
+            font-size: 1.1em;
+            text-transform: uppercase;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        .entry { margin-bottom: 18px; }
+        .entry-header { display: flex; justify-content: space-between; font-weight: bold; }
+        .date-range { font-size: 0.9em; color: #777; font-weight: normal; }
+        .subtitle { font-style: italic; color: var(--secondary-text); font-size: 0.95em; }
+        
+        ul { padding-left: 18px; margin: 8px 0; }
+        li { margin-bottom: 4px; font-size: 0.92em; }
+        .skill-cat { font-weight: bold; margin-top: 10px; display: block; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HARLEEN KAUR</h1> [cite: 1]
+        <div class="contact-bar">
+            <span>📍 CHANDIGARH</span> [cite: 4]
+            <span>📞 +91 7037937005</span> [cite: 2]
+            <span>✉️ KAURHARLEEN@GMAIL.COM</span> [cite: 3]
+            <span>🔗 linkedin.com/in/harleen-kaur-499518366</span> [cite: 5, 6]
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-col">
+            <section>
+                <h2>Objectives</h2>
+                <p style="font-size: 0.95em;">
+                    Driven B.Com undergraduate with strong leadership exposure, seeking opportunities to apply business, communication skills and strategic thinking in dynamic organisations[cite: 10]. 
+                    Committed to continuous learning, impact driven work and contributing to growth in domestic and international business environments[cite: 11, 12].
+                </p>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                <div class="entry">
+                    <div class="entry-header">
+                        <span>MCM DAV College for Women, Chandigarh</span> [cite: 13]
+                        <span class="date-range">2024 - 2027</span> [cite: 15]
+                    </div>
+                    <div class="subtitle">Bachelor of Commerce (B.Com) - Second Year</div> [cite: 13, 14]
+                </div>
+                <div class="entry">
+                    <div class="entry-header">
+                        <span>The Gurukul Foundation School, Kashipur</span> [cite: 16]
+                        <span class="date-range">2023 - 2024</span> [cite: 18]
+                    </div>
+                    <div class="subtitle">CBSE Commerce (Higher Secondary) - 95%</div> [cite: 16, 17]
+                </div>
+                <div class="entry">
+                    <div class="entry-header">
+                        <span>High School (Xth Standard CBSE)</span> [cite: 19]
+                        <span class="date-range">2021 - 2022</span> [cite: 21]
+                    </div>
+                    <div class="subtitle">Marks: 93%</div> [cite: 20]
+                </div>
+            </section>
+
+            <section>
+                <h2>Experience</h2>
+                <div class="entry">
+                    <div class="entry-header">
+                        <span>Qualy5 Business Solution</span> [cite: 56]
+                        <span class="date-range">Jan 2026 - Present</span> [cite: 57]
+                    </div>
+                    <div class="subtitle">Digital Marketing Intern (6 Months)</div> [cite: 56]
+                </div>
+            </section>
+
+            <section>
+                <h2>Leadership & Activities</h2>
+                <ul>
+                    <li>Core member of Viksit Bharat Community; managed planning and execution of student initiatives[cite: 52].</li>
+                    <li>Participated in student body elections for the post of Vice President[cite: 54].</li>
+                    <li>Planned and managed food stalls (2024 & 2025), handling sales and cost management[cite: 54].</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="side-col">
+            <section>
+                <h2>Skills</h2>
+                <span class="skill-cat">Marketing & Research</span> [cite: 22]
+                <ul>
+                    <li>Social media marketing</li> [cite: 22]
+                    <li>Canva</li> [cite: 23]
+                    <li>Market research</li> [cite: 24]
+                    <li>Data collection</li> [cite: 26]
+                </ul>
+
+                <span class="skill-cat">Business & Academic</span> [cite: 28]
+                <ul>
+                    <li>Accounting concepts</li> [cite: 29]
+                    <li>International trade</li> [cite: 32]
+                    <li>MS Excel (Beginner)</li> [cite: 33]
+                </ul>
+
+                <span class="skill-cat">Soft Skills</span> [cite: 34]
+                <ul>
+                    <li>Team coordination</li> [cite: 36]
+                    <li>Time management</li> [cite: 37]
+                    <li>Problem solving</li> [cite: 38]
+                </ul>
+            </section>
+
+            <section>
+                <h2>Certifications</h2>
+                <ul>
+                    <li>Social Media Marketing: HP (Nov 2025)</li> [cite: 49, 51]
+                    <li>Leadership Training: M.R. Pai Foundation (Aug 2024)</li> [cite: 48, 50]
+                </ul>
+            </section>
+
+            <section>
+                <h2>Languages</h2>
+                <ul>
+                    <li>English</li> [cite: 44]
+                    <li>Hindi</li> [cite: 44]
+                    <li>Punjabi</li> [cite: 44]
+                </ul>
+            </section>
+        </div>
+    </div>
+
+</body>
+</html>
